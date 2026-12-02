@@ -161,3 +161,31 @@ body::before {
     height: 300px; /* Adjust this to your preferred height */
     object-fit: cover; /* Keeps images looking good without stretching */
   }
+/* Fix universal box-sizing (* instead of -) */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Make all non-slider images scale cleanly on mobile and desktop */
+main img,
+.container img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Prevent accidental horizontal overflow on mobile */
+html, body {
+  overflow-x: hidden;
+}
+
+/* Use scroll on mobile so fixed background doesn't jump */
+@media (max-width: 768px) {
+  body {
+    background-attachment: scroll;
+  }
+
+  main {
+    padding: 1.15rem;
+  }
+}
