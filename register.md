@@ -25,5 +25,3 @@ A hands-on introduction to design and printing. You will learn the concepts that
 ### Register
 
 [**Register now: open the form**](https://forms.gle/2j8ctPJKu3UCix4o8)
-
-Prefer to ask first? Message us on WhatsApp at [97390 68298](https://wa.me/919739068298).
