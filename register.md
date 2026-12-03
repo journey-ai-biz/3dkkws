@@ -3,6 +3,10 @@ title: Register for the 3D Printing Workshop
 permalink: /register/
 ---
 
+### Register
+
+[**Register now: open the form**](https://forms.gle/2j8ctPJKu3UCix4o8)
+
 ![3DKK Maker Space 3D printing workshop poster](/assets/images/3dkkws-poster.png)
 
 ### 3D printing workshop at 3DKK Maker Space
